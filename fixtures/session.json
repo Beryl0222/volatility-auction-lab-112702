@@ -168,7 +168,7 @@
       "type": "credit_update",
       "payload": {
         "member": "M1",
-        "credit": "170000"
+        "credit": "230000"
       }
     },
     {
